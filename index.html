@@ -154,6 +154,30 @@
     font-weight: 700;
   }
 
+  .steam-btn {
+    display: inline-block;
+    margin-top: 26px;
+    padding: 14px 30px;
+    border: 2px solid #F2871F;
+    color: #F2871F;
+    text-decoration: none;
+    font-family: 'Arial Narrow', Arial, sans-serif;
+    font-weight: 700;
+    font-style: italic;
+    font-size: 18px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    animation: fadeUp 0.8s ease-out 1.15s both;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  .steam-btn:hover,
+  .steam-btn:focus-visible {
+    background: #F2871F;
+    color: #050505;
+    outline: none;
+  }
+
   .socials {
     display: flex;
     justify-content: center;
@@ -448,11 +472,11 @@
 
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
-    .logo-wrap, .tagline, .divider, .sub, .socials, .scroll-cue, .scroll-cue .arrow {
+    .logo-wrap, .tagline, .divider, .sub, .steam-btn, .socials, .scroll-cue, .scroll-cue .arrow {
       animation: none !important;
       opacity: 1 !important;
     }
-    .logo-wrap, .tagline, .sub, .socials { transform: none !important; }
+    .logo-wrap, .tagline, .sub, .steam-btn, .socials { transform: none !important; }
     .tagline .glitch::before,
     .tagline .glitch::after {
       animation: none !important;
@@ -478,9 +502,12 @@
       <div class="divider"></div>
 
       <p class="sub">
-        An adventure worth remembering.<br>
-        <strong>Wishlist coming soon.</strong>
+        An adventure worth remembering.
       </p>
+
+      <a class="steam-btn" href="https://store.steampowered.com/app/5661400/My_name_is_J/" target="_blank" rel="noopener">
+        Wishlist on Steam
+      </a>
 
       <div class="socials">
         <a href="https://www.youtube.com/@RoomGames-1" target="_blank" rel="noopener">
